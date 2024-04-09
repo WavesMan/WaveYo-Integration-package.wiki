@@ -6,19 +6,19 @@
 
 打开Steam按图示操作
 
-![001.png](./Files/Pictures/ScreenShoot/001.png)
+![001.png](https://raw.githubusercontent.com/WavesMan/Lethal_Company-Integration-package/main/Files/Pictures/ScreenShoot/001.png)
 
 ##### 第二步：
 
-![002.png](./Files/Pictures/ScreenShoot/002.png)
+![002.png](https://raw.githubusercontent.com/WavesMan/Lethal_Company-Integration-package/main/Files/Pictures/ScreenShoot/002.png)
 
 ##### 第三步：
 
-![003.png](./Files/Pictures/ScreenShoot/003.png)
+![003.png](https://raw.githubusercontent.com/WavesMan/Lethal_Company-Integration-package/main/Files/Pictures/ScreenShoot/003.png)
 
 ##### 第四步：
 
-![004.png](./Files/Pictures/ScreenShoot/004.png)
+![004.png](https://raw.githubusercontent.com/WavesMan/Lethal_Company-Integration-package/main/Files/Pictures/ScreenShoot/004.png)
 
 ##### 第五步：
 
@@ -32,15 +32,15 @@
 
 当zip文件显示情况<mark>如下图一</mark>时，而<mark>非图二</mark>时执行**第八步**
 
-![005.png](./Files/Pictures/ScreenShoot/005.png)
+![005.png](https://raw.githubusercontent.com/WavesMan/Lethal_Company-Integration-package/main/Files/Pictures/ScreenShoot/005.png)
 
-![006.png](./Files/Pictures/ScreenShoot/006.png)
+![006.png](https://raw.githubusercontent.com/WavesMan/Lethal_Company-Integration-package/main/Files/Pictures/ScreenShoot/006.png)
 
 ##### 第八步：
 
 全选zip文件中所有文件拖入（解压）进致命公司根目录（如图）
 
-![007.png](./Files/Pictures/ScreenShoot/007.png)
+![007.png](https://raw.githubusercontent.com/WavesMan/Lethal_Company-Integration-package/main/Files/Pictures/ScreenShoot/007.png)
 
 ### 2、自动化脚本安装（推荐）
 
