@@ -8,7 +8,6 @@
 
 #### 微信赞赏码
 
-![wx.png](https://raw.githubusercontent.com/WavesMan/Lethal_Company-Integration-package/main/Files/Pictures/WeChat/wx.png)
 <img title="wx.png" src="https://raw.githubusercontent.com/WavesMan/Lethal_Company-Integration-package/main/Files/Pictures/WeChat/wx.png" alt="mm_reward_qrcode_1712427314053.png" width="328" data-align="center">
 
 #### 支付宝赞助
