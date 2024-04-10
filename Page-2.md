@@ -10,7 +10,7 @@
 
 ##### 发布仓库
 
-           GitHub库：[戳此链接](https://github.com/WavesMan/Lethal_Company-Integration-package) | Gitee仓库：[戳此链接](https://gitee.com/waves-man/Lethal_Company-Integration-package)
+           [GitHub库](https://github.com/WavesMan/Lethal_Company-Integration-package) | [Gitee仓库](https://gitee.com/waves-man/Lethal_Company-Integration-package)
 
 ##### 整合包Release
 
