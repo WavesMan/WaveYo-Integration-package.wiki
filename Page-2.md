@@ -10,17 +10,11 @@
 
 ##### 发布仓库
 
-           GitHub库：[戳此链接](https://github.com/WavesMan/Lethal_Company-Integration-package)](https://github.com/WavesMan/Lethal_Company-Integration-package)
-
-           Gitee仓库：[戳此链接](https://gitee.com/waves-man/Lethal_Company-Integration-package)](https://gitee.com/waves-man/Lethal_Company-Integration-package)
+           GitHub库：[戳此链接](https://github.com/WavesMan/Lethal_Company-Integration-package) | Gitee仓库：[戳此链接](https://gitee.com/waves-man/Lethal_Company-Integration-package)
 
 ##### 整合包Release
 
-           [GitHub下载](https://github.com/WavesMan/Lethal_Company-Integration-package/releases)](https://github.com/WavesMan/Lethal_Company-Integration-package/releases)
-
-           [Gitee下载](https://gitee.com/waves-man/Lethal_Company-Integration-package/releases)](https://gitee.com/waves-man/Lethal_Company-Integration-package/releases)
-
-           [123网盘下载](https://www.123pan.com/s/hbHPjv-Ox1MA.html)](https://www.123pan.com/s/hbHPjv-Ox1MA.html)
+           [GitHub下载](https://github.com/WavesMan/Lethal_Company-Integration-package/releases) | [Gitee下载](https://gitee.com/waves-man/Lethal_Company-Integration-package/releases) | [123网盘下载](https://www.123pan.com/s/hbHPjv-Ox1MA.html)
 
 ##### 自动下载更新脚本
 
