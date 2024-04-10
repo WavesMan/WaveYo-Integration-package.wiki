@@ -24,6 +24,4 @@
 
 ##### 自动下载更新脚本
 
-           [GitHub下载](https://github.com/WavesMan/WaveYo-Integration-package/releases/tag/Auto-v1.1)
-
-           [Gitee下载](https://gitee.com/waves-man/WaveYo-Integration-package/releases/tag/Auto-v1.1)
+           [GitHub下载](https://github.com/WavesMan/WaveYo-Integration-package/releases/tag/Auto-v1.1) | [Gitee下载](https://gitee.com/waves-man/WaveYo-Integration-package/releases/tag/Auto-v1.1)
