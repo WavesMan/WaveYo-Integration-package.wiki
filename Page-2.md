@@ -24,4 +24,5 @@
 
 ##### 自动下载更新脚本
 
-           [[点击这里](https://github.com/WavesMan/Lethal_Company-Integration-package/releases/download/Auto-v1.0/Auto.Download.this.Integration-Package_v1.0.zip)](https://github.com/WavesMan/Lethal_Company-Integration-package/releases/download/Auto-v1.0/Auto.Download.this.Integration-Package_v1.0.zip)
+           [GitHub下载](https://github.com/WavesMan/WaveYo-Integration-package/releases/tag/Auto-v1.1)
+           [Gitee下载](https://gitee.com/waves-man/WaveYo-Integration-package/releases/tag/Auto-v1.1)
